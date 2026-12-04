@@ -244,7 +244,7 @@
 		"outerColor": [26,95,162],
 		"innerColor": [42,95,15],
 		"uniqueName": "Green Mountain Boys",
-		"uniques": [""],
+		"uniques": ["All newly-trained [Ranged Gunpowder] units receive the [Green Mountain Boys] promotion"],
 		"cities": ["Montpelier",
 			"Burlington","Windsor","Essex","Colchester","Rutland",
 			"Bennington","Brattleboro","Milton","Hartford","Middlebury",
