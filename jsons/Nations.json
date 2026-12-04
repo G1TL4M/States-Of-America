@@ -220,6 +220,39 @@
 			"Colombia"],
 	},
 	{
+		"name": "Vermont",
+		"leaderName": "Thomas Chittenden",
+		"adjective": ["Vermonter"],
+		"startBias": ["Hill"],
+
+		"startIntroPart1": "uh",
+		"startIntroPart2": "uh",
+
+		"declaringWar": "uh",
+		"attacked": "uh",
+		"defeated": "uh",
+		"introduction": "uh",
+
+		"neutralHello": "heya",
+		
+		"hateHello": "...",
+
+		"tradeRequest": "uh",
+		"denounced": "uh",
+		"declaringfriendship": "uh",
+
+		"outerColor": [26,95,162],
+		"innerColor": [42,95,15],
+		"uniqueName": "Green Mountain Boys",
+		"uniques": [""],
+		"cities": ["Montpelier",
+			"Burlington","Windsor","Essex","Colchester","Rutland",
+			"Bennington","Brattleboro","Milton","Hartford","Middlebury",
+		    "Springfield","Barre","Winooski","Shelburne","St Johnsbury",
+			"St Albans","Newport","Vergennes","Westminster","Castleton",
+			"Williston","Hubbardton"],
+	},
+	{
 		"name": "Virginia",
 		"leaderName": "George Washington",
 		"adjective": ["Virginian"],
@@ -364,5 +397,17 @@
 		"outerColor": [0, 0, 0],
 		"innerColor": [188, 155, 77],
 		"cities": ["Salt Lake City"]
+	},
+	{
+		"name": "Window Rock",
+		"adjective": ["Navajo"],
+		"cityStateType": "Cultured",
+
+		"declaringWar": "We have wanted this for a LONG time. War it shall be.",
+		"attacked": "Very well, we will kick you back to the ancient era!",
+		"defeated": "This isn't how it is supposed to be!",
+		"outerColor": [0, 0, 0],
+		"innerColor": [208, 194, 38],
+		"cities": ["Window Rock"]
 	}
 ]
