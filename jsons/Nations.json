@@ -255,6 +255,7 @@
 	{
 		"name": "Virginia",
 		"leaderName": "George Washington",
+		"personality": "George Washington",
 		"adjective": ["Virginian"],
 		"startBias": ["Coast"],
 
