@@ -241,8 +241,8 @@
 		"denounced": "uh",
 		"declaringfriendship": "uh",
 
-		"outerColor": [26,95,162],
-		"innerColor": [42,95,15],
+		"outerColor": [34,71,15],
+		"innerColor": [94,143,189],
 		"uniqueName": "Green Mountain Boys",
 		"uniques": ["All newly-trained [Ranged Gunpowder] units receive the [Green Mountain Boys] promotion"],
 		"cities": ["Montpelier",
